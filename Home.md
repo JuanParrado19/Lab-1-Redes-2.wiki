@@ -13,4 +13,7 @@
 Este direccionamiento es sobre el cual se basa todo el laboratorio. Para para intranet, una en Bogotá, y otra en Madrid se hizo su respectivo Subneteo, el cual se mostrara mas adelante en la solución de este laboratorio.
 
 ##2##
-##
+#La topología implementada en cisco packet tracer#
+![image](https://user-images.githubusercontent.com/63116950/219531630-8f28fcca-cd05-4dc6-a959-0f965112b941.png)
+
+##3##
