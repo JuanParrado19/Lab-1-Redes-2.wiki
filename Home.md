@@ -1,3 +1,3 @@
 #Presentacion Laboratorio #1 - Gestión de Redes#
-#Solucion#
+##Solución##
 ###  
