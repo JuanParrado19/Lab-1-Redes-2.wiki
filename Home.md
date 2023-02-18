@@ -152,3 +152,14 @@ Y el servidor DNS permite traducir la direccion del servidor web, a todos aquell
 _**3**_
 
 bbb
+
+## CONCLUSIONES Y RETOS
+
+Los retos que se tuvieron al momento de configurar el OSPF fueron las asignaciones de las IP´s que se configuraban en cada serial de los routers ya que se tuvo que realizar cada una de estas asignaciones dentro de diferentes subredes. Además tuvimos un reto configurando el OSPF en los  routers de BOG Y ESP ya que estos se conectaban a la intranet y el DMZ por lo que las direcciones IP´s que se tenían que poner ahí para que funcionara el protocolo chocaban con algunas subredes ya utilizadas. 
+
+## BIBLIOGRAFÍA
+
+Choque, R. C. (2020, 18 marzo). Configurar OSPF en cisco packet tracer [Vídeo]. YouTube. https://www.youtube.com/watch?v=dP8zCQGQZv0&feature=youtu.be
+
+
+
