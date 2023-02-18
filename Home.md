@@ -189,9 +189,17 @@ Por otra parte la creación de vlans, se puede restringir de una forma mucho mas
 Por último el uso de los ACL nos ofrece la oportunidad de crear redes mucho más únicas y con especificaciones que nos dan redes robustas, que cada vez se parecen a las de infraestructuras de red que usamos día a día. Además, mientras se respete el orden con el que se configura, es muy sencilla su configuración. 
 
 
-### BIBLIOGRAFÍA
+### Bibliografía
 
 Choque, R. C. (2020, 18 marzo). Configurar OSPF en cisco packet tracer [Vídeo]. YouTube. https://www.youtube.com/watch?v=dP8zCQGQZv0&feature=youtu.be
+
+danscourses. (2012, 29 febrero). Extended Access List (ACL) for the Cisco CCNA – Part 1 [Vídeo].YouTube. https://www.youtube.com/watch?v=FIVJUx1k3xA 
+
+kalerolinex. (2014, 3 junio). ACL04. Cisco Systems. Repaso de clase sobre ACL STANDARD. Ejemplo2 básico.[Vídeo]. YouTube. https://www.youtube.com/watch?v=DnWufSCX0yU
+
+
+Configure Commonly Used IP ACLs. (2022, 4 octubre). Cisco. https://www.cisco.com/c/en/us/support/docs/ip/access-lists/26448-ACLsamples.html
+
 
 
 
