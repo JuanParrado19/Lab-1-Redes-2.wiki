@@ -50,6 +50,6 @@ Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 2 de intranet Bogo
 
 Y finalmente, la conexión entre el Pc 1 de intranet Bogotá y el servidor web, por medio del puerto HTTPS:
 
-jj
+Cesar
 
 ##9##
