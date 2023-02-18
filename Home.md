@@ -25,7 +25,6 @@ La configuración que se realizo contiene ambos tipos de asignaciones, tanto din
 
 Por su parte el direccionamiento dinámico fue otorgado a los Pc´s de la red de Bogotá, por medio del servidor DHCP que se encuentra en esa intranet, en los terminales que se debe configurar son en los propios que la vlan que necesítele direccionamiento dinámico este utilizando.
 
-Para poder desarrollar el servicio de enrutamiento OSPF para el correcto funcionamiento, tuvimos que configurar toda la red de ISP, en donde a cada uno le asignamos una IP dentro de las subredes correspondientes para cada router, después de esto se configuro mediante el terminal el protocolo asignándole a este mismo los IP´s de cada uno de los ISP. Además al R1_BOG Y R1_ESP se le configuraron las IP´s del DMZ y la intranet.  
 
 _**4. Access List Control**_
 
@@ -144,7 +143,7 @@ Como se mostro anteriormente, se respondió a las preguntas propuestas en para e
 
 _**2**_
 
-aaa
+Para poder desarrollar el servicio de enrutamiento OSPF para el correcto funcionamiento, tuvimos que configurar toda la red de ISP, en donde a cada uno le asignamos una IP dentro de las subredes correspondientes para cada router, después de esto se configuro mediante el terminal el protocolo asignándole a este mismo los IP´s de cada uno de los ISP. Además al R1_BOG Y R1_ESP se le configuraron las IP´s del DMZ y la intranet. Analizando el trafico, podemos ver que con el protocolo OSPF hay un enrutamiento de los paquetes más eficiente dentro de los ISP y este protocolo es el que nos permite la conexión entre las redes de la intranet de MAD y la BOG además de los servicios web que también se pueden acceder desde ambas redes.
 
 _**3**_
 
