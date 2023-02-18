@@ -71,17 +71,21 @@ _**7. Verificaciones**_
 Para verificar que los servicios se han configurado correctamente, se adjunta evidencia de una captura de un computador de la intranet de Bogotá utilizando DHCP, el border router de la intranet de Bogotá, el servidor DNS de DMZ, un router de ISP, y finalmente el router border de intranet de Madrid.
 
 Pc:
+
 ![image](https://user-images.githubusercontent.com/63116950/219882637-652b58fd-06c9-4bae-8e29-472d9c7e777a.png)
 
 Router borde intranet Bogotá:
+
 ![image](https://user-images.githubusercontent.com/63116950/219882678-450ef522-d5a6-4ed2-b9f4-8b4674e02b6d.png)
 ![image](https://user-images.githubusercontent.com/63116950/219882689-e4d6c1c7-4a27-47af-b0e0-327097511c7d.png)
 
 Servidor DNS:
+
 ![image](https://user-images.githubusercontent.com/63116950/219882708-bea8e7ad-fd43-4fbb-891a-7606a4f356ba.png)
 
 
 Router borde intranet Madrid:
+
 ![image](https://user-images.githubusercontent.com/63116950/219882736-31f4f52b-9bba-4342-aa30-f0d2c13b380b.png)
 ![image](https://user-images.githubusercontent.com/63116950/219882739-aabbf517-5910-4ce1-b9a0-564b5a919336.png)
  
