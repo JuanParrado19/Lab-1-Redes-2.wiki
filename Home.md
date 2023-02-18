@@ -56,3 +56,6 @@ Cesar
 ##9##
 
 Para la configuración de los routers y los switches, se enviara un archivo en la carpeta del proyecto .txt en Word, donde se mostrara toda la configuración con la que corren los dispositivos de la red
+
+###Resultados y Análisis###
+
