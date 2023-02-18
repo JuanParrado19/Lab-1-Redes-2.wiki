@@ -12,7 +12,7 @@ El esquema de direccionamiento que se realizo para este laboratorio, fue el sigu
 
 ![image](https://user-images.githubusercontent.com/63116950/219531250-2c2a49e5-7bc4-4825-afc4-efec26fd41ef.png)
 
-Este direccionamiento es sobre el cual se basa todo el laboratorio. Para para intranet, una en Bogotá, y otra en Madrid se hizo su respectivo Subneteo, el cual se mostrara mas adelante en la solución de este laboratorio.
+Este direccionamiento es sobre el cual se basa todo el laboratorio. Para intranet, una en Bogotá, y otra en Madrid se hizo su respectivo Subneteo, el cual se mostrara mas adelante en la solución de este laboratorio.
 
 _**2.**_
 _**La topología implementada en Cisco Packet Tracer**_
