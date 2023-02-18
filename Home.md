@@ -155,11 +155,15 @@ bbb
 
 ### Retos
 
-Los retos que se tuvieron al momento de configurar el OSPF fueron las asignaciones de las IP´s que se configuraban en cada serial de los routers ya que se tuvo que realizar cada una de estas asignaciones dentro de diferentes subredes. Además tuvimos un reto configurando el OSPF en los  routers de BOG Y ESP ya que estos se conectaban a la intranet y el DMZ por lo que las direcciones IP´s que se tenían que poner ahí para que funcionara el protocolo chocaban con algunas subredes ya utilizadas. 
+Los retos que se tuvieron al momento de configurar el OSPF fueron las asignaciones de las IP´s que se configuraban en cada serial de los routers ya que se tuvo que realizar cada una de estas asignaciones dentro de diferentes subredes. Además tuvimos un reto configurando el OSPF en los  routers de BOG Y ESP ya que estos se conectaban a la intranet y el DMZ por lo que las direcciones IP´s que se tenían que poner ahí para que funcionara el protocolo chocaban con algunas subredes ya utilizadas.
+
+Los retos que se tuvieron que sobrepasar al momento de crear la topología y las diferentes vlans fueron el cuidado que se tuvo que tener al hacer la configuración de los switches o routers de las intranets, ya que cualquier mala configuración, o mínima equivocación en el direccionamiento de vlans, default Gateway, o demás servicios que necesitaba la red, podían llevar a que esta no funcionara correctamente.
 
 ### Conclusiones
 
-Concluyendo podemos ver que el protocolo de enrutamiento OSPF nos ayudo a conectar las Intranets y tener conexión hacía los servidores del DMZ, además podemos ver una gran mejora en redes grandes frente al protocolo de RIP ya que no tenemos una limitación en el conteo de saltos y el tema de costos. 
+Concluyendo podemos ver que el protocolo de enrutamiento OSPF nos ayudo a conectar las Intranets y tener conexión hacía los servidores del DMZ, además podemos ver una gran mejora en redes grandes frente al protocolo de RIP ya que no tenemos una limitación en el conteo de saltos y el tema de costos.
+
+También concluimos que por medio de la creación de vlans, se puede restringir de una forma mucho mas controlada el acceso por ciertos puertos a características de la red, ya que sin la creación de subredes, se tendría que aplicar este control a todos los hots, lo cual no seria muy conveniente
 
 ### BIBLIOGRAFÍA
 
