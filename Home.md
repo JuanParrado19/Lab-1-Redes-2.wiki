@@ -7,7 +7,7 @@
 ##1##
 
 El esquema de direccionamiento que se realizo para este laboratorio, fue el siguiente, se mostrara a continuación:
-![image](https://user-images.githubusercontent.com/63116950/219531179-36184670-43f1-4d57-a838-96f6ed532d3e.png)
+![image]()
 
 ![image](https://user-images.githubusercontent.com/63116950/219531250-2c2a49e5-7bc4-4825-afc4-efec26fd41ef.png)
 
@@ -26,11 +26,12 @@ Por su parte el direccionamiento dinámico fue otorgado a los Pc´s de la red de
 
 Para la configuración de las Access List Control (ACL) debíamos de tener en cuenta algunos conceptos, el protocolo HTTPs y el HTTP se diferencian por factores de seguridad y el puerto por el que se accede a estos, en el caso del puerto 80, se usa HTTP, mientras que HTTPs el 443. Con esto en mente, debemos usar ACL extendido por que este es el que nos da mucha mas libertad a la hora de poner filtros, como necesitamos un filtro de puerto, esto debe ser TCP además de usar de ‘eq’ con referencia a equals. La ubicación de estos deben ser en puntos estratégicos, nosotros lo ubicamos de la siguiente forma:
 
-![image](https://user-images.githubusercontent.com/63116950/219531630-8f28fcca-cd05-4dc6-a959-0f965112b941.png)
+![SCR-20230218-gwb](https://user-images.githubusercontent.com/88839008/219881150-aa4971a0-2bba-4fe6-9cd9-7f0ef4f4b859.png)
 
 En el R1, ACL está ubicado de salida ya que no debe dejar que algunos paquetes específicos lleguen al servidor. Esto se logra mediante el comando
 
-`Access-list 100 deny tcp 172.21.4.0 0.0.3.255 any eq 80`
+`Access-list 100 deny tcp 172.21.4.0 0.0.3.255 any eq 80` 
+
 `Access-list 100 permit ip any any`
 
 Donde creamos un grupo de Access-list este está numerado con el 100, ya que indica que se trata de un ACL extendido, estos van de los rangos de 100-199, en el caso de realizar uno estándar, debe ir del 1-99. Luego indicamos la ip de la Vlan que restringimos con su respectiva wildcard, en este caso la única que tenía restricciones en la Intranet-Bog era la Vlan de ingeniería, donde debía acceder únicamente por el puerto 80 (HTTP) por esto todos los puertos (any) que sean iguales (eq) al 80. El resto de host debia acceder sin problema al servidor, por lo que el siguiente comando permite cualquier origen, a cualquier destino.
@@ -38,7 +39,9 @@ Donde creamos un grupo de Access-list este está numerado con el 100, ya que ind
 Por parte del segundo filtro se realiza también de salida pero del router de Madrid, aumentamos el grupo de AC, para evitar cualquier posible conflicto. Se deniega el acceso al mismo server por puerto 80 a los hosts de Tesoreria, luego se bloquea el acceso de Vicepresidencia a todo el server, por lo que se bloquea toda la ip, no un puerto de ella. Luego los restantes pueden tener acceso.
   
 `Access-list 101 deny tcp 10.115.2.0 0.0.1.255 any eq 80 `
+
 `Access-list 101 deny ip 10.115.4.0 0.0.1.255 host 161.125.10.14 `
+
 `Access-list 101 permit ip any any `
 
 ##5##
