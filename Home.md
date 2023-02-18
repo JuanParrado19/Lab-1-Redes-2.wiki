@@ -110,15 +110,25 @@ _**8. Pruebas**_
 
 Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 6 de intranet Madrid:
 
-![image](https://user-images.githubusercontent.com/63116950/219828406-a1b36404-8bea-4e9f-aa08-29bac40efc0b.png)
+![pc1apc6](https://user-images.githubusercontent.com/88839008/219884898-46499b38-4b34-42cd-992a-347bbc49964d.png)
+
 
 Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 2 de intranet Bogotá, los cuales son de diferente vlan:
 
-![image](https://user-images.githubusercontent.com/63116950/219828783-9e361520-7550-45bf-8377-27a0d3ba0245.png)
+![pc1apc2](https://user-images.githubusercontent.com/88839008/219884908-772ba88d-d691-4f41-90e5-d6b0f00bfac7.png)
+
 
 Y finalmente, la conexión entre el Pc 1 de intranet Bogotá y el servidor web, por medio del puerto HTTPS:
 
-Cesar
+![pc1aweb](https://user-images.githubusercontent.com/88839008/219884915-7c13d818-a1fb-47ec-98fc-21fafc3a2f17.png)
+
+![pc1awebHTTPS](https://user-images.githubusercontent.com/88839008/219884938-40a322a3-d862-4bea-b576-6f5bec16abaa.png)
+
+En el caso de usar el puerto 80, obtenemos los siguiente
+![pc1awebHTTP](https://user-images.githubusercontent.com/88839008/219884930-d6120928-b0a6-468f-83e5-a1f63d22e798.png)
+
+
+
 
 _**9**_
 
