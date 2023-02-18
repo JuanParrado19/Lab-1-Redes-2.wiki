@@ -153,9 +153,13 @@ _**3**_
 
 bbb
 
-### CONCLUSIONES Y RETOS
+### Retos
 
 Los retos que se tuvieron al momento de configurar el OSPF fueron las asignaciones de las IP´s que se configuraban en cada serial de los routers ya que se tuvo que realizar cada una de estas asignaciones dentro de diferentes subredes. Además tuvimos un reto configurando el OSPF en los  routers de BOG Y ESP ya que estos se conectaban a la intranet y el DMZ por lo que las direcciones IP´s que se tenían que poner ahí para que funcionara el protocolo chocaban con algunas subredes ya utilizadas. 
+
+### Conclusiones
+
+Concluyendo podemos ver que el protocolo de enrutamiento OSPF nos ayudo a conectar las Intranets y tener conexión hacía los servidores del DMZ, además podemos ver una gran mejora en redes grandes frente al protocolo de RIP ya que no tenemos una limitación en el conteo de saltos y el tema de costos. 
 
 ### BIBLIOGRAFÍA
 
