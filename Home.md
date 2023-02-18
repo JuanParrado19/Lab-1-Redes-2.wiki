@@ -25,6 +25,8 @@ La configuración que se realizo contiene ambos tipos de asignaciones, tanto din
 
 Por su parte el direccionamiento dinámico fue otorgado a los Pc´s de la red de Bogotá, por medio del servidor DHCP que se encuentra en esa intranet, en los terminales que se debe configurar son en los propios que la vlan que necesítele direccionamiento dinámico este utilizando.
 
+Para poder desarrollar el servicio de enrutamiento OSPF para el correcto funcionamiento, tuvimos que configurar toda la red de ISP, en donde a cada uno le asignamos una IP dentro de las subredes correspondientes para cada router, después de esto se configuro mediante el terminal el protocolo asignándole a este mismo los IP´s de cada uno de los ISP. Además al R1_BOG Y R1_ESP se le configuraron las IP´s del DMZ y la intranet.  
+
 _**4. Access List Control**_
 
 Para la configuración de las Access List Control (ACL) debíamos de tener en cuenta algunos conceptos, el protocolo HTTPs y el HTTP se diferencian por factores de seguridad y el puerto por el que se accede a estos, en el caso del puerto 80, se usa HTTP, mientras que HTTPs el 443. Con esto en mente, debemos usar ACL extendido por que este es el que nos da mucha mas libertad a la hora de poner filtros, como necesitamos un filtro de puerto, esto debe ser TCP además de usar de ‘eq’ con referencia a equals. La ubicación de estos deben ser en puntos estratégicos, nosotros lo ubicamos de la siguiente forma:
