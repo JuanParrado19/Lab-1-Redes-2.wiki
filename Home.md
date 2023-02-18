@@ -30,3 +30,26 @@ Cesar 🚨
 El protocolo utilizado para la intercomunicación entre vlans e intra vlans fue "OSPF", esto para poder conectar los diferentes routers ISP, y las vlans en cada intranet (Bogotá y Madrid). 
 
 De igual manera, se utilizaron rutas estáticas, como la salida de la red DMZ a el router R1_Bog, o las correspondientes salidas a sus border routers de las intranet. Se adjunta evidencia de la configuración OSPF de todos los routers de la red
+
+##6##
+
+No se necesitaron servicios adicionales para el correcto funcionamiento de la red.
+
+##7##
+
+Para verificar que los servicios se han configurado correctamente, se adjunta evidencia de una captura de un computador de la intranet de Bogotá utilizando DHCP, el border router de la intranet de Bogotá, el servidor DNS de DMZ, un router de ISP, y finalmente el router border de intranet de Madrid.
+
+##8##
+Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 6 de intranet Madrid:
+
+![image](https://user-images.githubusercontent.com/63116950/219828406-a1b36404-8bea-4e9f-aa08-29bac40efc0b.png)
+
+Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 2 de intranet Bogotá, los cuales son de diferente vlan:
+
+![image](https://user-images.githubusercontent.com/63116950/219828783-9e361520-7550-45bf-8377-27a0d3ba0245.png)
+
+Y finalmente, la conexión entre el Pc 1 de intranet Bogotá y el servidor web, por medio del puerto HTTPS:
+
+jj
+
+##9##
