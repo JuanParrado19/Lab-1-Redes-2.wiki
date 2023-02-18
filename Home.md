@@ -5,6 +5,7 @@
 ###Procedimiento###
 
 ##1##
+
 El esquema de direccionamiento que se realizo para este laboratorio, fue el siguiente, se mostrara a continuación:
 ![image](https://user-images.githubusercontent.com/63116950/219531179-36184670-43f1-4d57-a838-96f6ed532d3e.png)
 
@@ -53,3 +54,5 @@ Y finalmente, la conexión entre el Pc 1 de intranet Bogotá y el servidor web, 
 Cesar
 
 ##9##
+
+Para la configuración de los routers y los switches, se enviara un archivo en la carpeta del proyecto .txt en Word, donde se mostrara toda la configuración con la que corren los dispositivos de la red
