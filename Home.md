@@ -1,4 +1,4 @@
-# Presentacion Laboratorio #1 - Gestión de Redes
+# Presentación Laboratorio #1 - Gestión de Redes
 
 ## Solución 
 
@@ -144,6 +144,10 @@ Como se mostro anteriormente, se respondió a las preguntas propuestas en para e
 _**2**_
 
 Para poder desarrollar el servicio de enrutamiento OSPF para el correcto funcionamiento, tuvimos que configurar toda la red de ISP, en donde a cada uno le asignamos una IP dentro de las subredes correspondientes para cada router, después de esto se configuro mediante el terminal el protocolo asignándole a este mismo los IP´s de cada uno de los ISP. Además al R1_BOG Y R1_ESP se le configuraron las IP´s del DMZ y la intranet. Analizando el trafico, podemos ver que con el protocolo OSPF hay un enrutamiento de los paquetes más eficiente dentro de los ISP y este protocolo es el que nos permite la conexión entre las redes de la intranet de MAD y la BOG además de los servicios web que también se pueden acceder desde ambas redes.
+
+También, como se mencionaba anteriormente, se utilizaron los servicios de DHCP, y DNS. El primer servicio le permitió a la red la distribución automática y dinámica de direcciones IP en la red de intranet de Bogotá, dando facilidad a la hora de conectarse a la red si llega un nuevo computador. Sin este servicio, la asignación de direcciones hubiera sido muchísimo mas lenta en esa intranet.
+
+Y el servidor DNS permite traducir la direccion del servidor web, a todos aquellos que necesitan encontrar la pagina web en la red de una formas mas sencilla, dando la capacidad a todos los computadores de las diferentes intranets de encontrar y ver la pagina web. Es por esto que este servicio es bastante importante en la configuración de esta red.
 
 _**3**_
 
