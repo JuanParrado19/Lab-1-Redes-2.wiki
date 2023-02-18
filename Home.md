@@ -131,7 +131,7 @@ En el caso de usar el puerto 80, obtenemos los siguiente
 
 
 
-_**9**_
+_**9.**_
 
 Para la configuración de los routers y los switches, se enviara un archivo en la carpeta del proyecto .txt en Word, donde se mostrara toda la configuración con la que corren los dispositivos de la red
 
