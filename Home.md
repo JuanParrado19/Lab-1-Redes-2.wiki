@@ -26,7 +26,8 @@ Por su parte el direccionamiento dinámico fue otorgado a los Pc´s de la red de
 
 Para la configuración de las Access List Control (ACL) debíamos de tener en cuenta algunos conceptos, el protocolo HTTPs y el HTTP se diferencian por factores de seguridad y el puerto por el que se accede a estos, en el caso del puerto 80, se usa HTTP, mientras que HTTPs el 443. Con esto en mente, debemos usar ACL extendido por que este es el que nos da mucha mas libertad a la hora de poner filtros, como necesitamos un filtro de puerto, esto debe ser TCP además de usar de ‘eq’ con referencia a equals. La ubicación de estos deben ser en puntos estratégicos, nosotros lo ubicamos de la siguiente forma:
 
-![SCR-20230218-gwb](https://user-images.githubusercontent.com/88839008/219881150-aa4971a0-2bba-4fe6-9cd9-7f0ef4f4b859.png)
+![SCR-20230218-gwb](https://user-images.githubusercontent.com/88839008/219881256-2f8219af-f9ac-495c-9327-0db693cb4d3b.png)
+
 
 En el R1, ACL está ubicado de salida ya que no debe dejar que algunos paquetes específicos lleguen al servidor. Esto se logra mediante el comando
 
