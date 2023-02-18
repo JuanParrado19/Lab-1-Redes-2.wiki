@@ -1,10 +1,10 @@
-#Presentacion Laboratorio #1 - Gestión de Redes#
+# Presentacion Laboratorio #1 - Gestión de Redes
 
-##Solución##
+## Solución 
 
-###Procedimiento###
+### Procedimiento 
 
-##1##
+**_1. Esquema de Direccionamiento_**
 
 El esquema de direccionamiento que se realizo para este laboratorio, fue el siguiente, se mostrara a continuación:
 
@@ -13,18 +13,17 @@ El esquema de direccionamiento que se realizo para este laboratorio, fue el sigu
 
 Este direccionamiento es sobre el cual se basa todo el laboratorio. Para para intranet, una en Bogotá, y otra en Madrid se hizo su respectivo Subneteo, el cual se mostrara mas adelante en la solución de este laboratorio.
 
-##2##
-La topología implementada en cisco packet tracer
+_**2.**_
+_**La topología implementada en Cisco Packet Tracer**_
 
 ![topologia](https://user-images.githubusercontent.com/88839008/219881717-03808680-bdc2-4502-844f-6f0bdc1d9995.png)
 
-
-##3##
+**_3. Configuraciones_**
 La configuración que se realizo contiene ambos tipos de asignaciones, tanto dinámicas como estáticas, la parte estática se utilizo para configurar la zona de DMZ, WAN, y las diferentes direcciones de los switches y routers de la intranet tanto de Bogotá como de los enlaces de ISP, también estas direcciones estáticas se usaron en la red de intranet de Madrid, y sus respectivos Pc´s.
 
 Por su parte el direccionamiento dinámico fue otorgado a los Pc´s de la red de Bogotá, por medio del servidor DHCP que se encuentra en esa intranet, en los terminales que se debe configurar son en los propios que la vlan que necesítele direccionamiento dinámico este utilizando.
 
-##4##
+_**4. Access List Control**_
 
 Para la configuración de las Access List Control (ACL) debíamos de tener en cuenta algunos conceptos, el protocolo HTTPs y el HTTP se diferencian por factores de seguridad y el puerto por el que se accede a estos, en el caso del puerto 80, se usa HTTP, mientras que HTTPs el 443. Con esto en mente, debemos usar ACL extendido por que este es el que nos da mucha mas libertad a la hora de poner filtros, como necesitamos un filtro de puerto, esto debe ser TCP además de usar de ‘eq’ con referencia a equals. La ubicación de estos deben ser en puntos estratégicos, nosotros lo ubicamos de la siguiente forma:
 
@@ -54,21 +53,20 @@ Por ultimo le asignamos a la interfaz se0/0/0 el ACL de salida.
 `Ip access-group 101 out`
 
 
-##5##
-
+_**5. Protocolo**_
 El protocolo utilizado para la intercomunicación entre vlans e intra vlans fue "OSPF", esto para poder conectar los diferentes routers ISP, y las vlans en cada intranet (Bogotá y Madrid). 
 
 De igual manera, se utilizaron rutas estáticas, como la salida de la red DMZ a el router R1_Bog, o las correspondientes salidas a sus border routers de las intranet. Se adjunta evidencia de la configuración OSPF de todos los routers de la red
 
-##6##
+_**6. Adicionales**_
 
 No se necesitaron servicios adicionales para el correcto funcionamiento de la red.
 
-##7##
+_**7. Verificaciones**_
 
 Para verificar que los servicios se han configurado correctamente, se adjunta evidencia de una captura de un computador de la intranet de Bogotá utilizando DHCP, el border router de la intranet de Bogotá, el servidor DNS de DMZ, un router de ISP, y finalmente el router border de intranet de Madrid.
 
-##8##
+_**8. Pruebas**_
 Prueba de conexión entre el Pc 1 de intranet Bogotá y el Pc 6 de intranet Madrid:
 
 ![image](https://user-images.githubusercontent.com/63116950/219828406-a1b36404-8bea-4e9f-aa08-29bac40efc0b.png)
@@ -81,9 +79,9 @@ Y finalmente, la conexión entre el Pc 1 de intranet Bogotá y el servidor web, 
 
 Cesar
 
-##9##
+_**9**_
 
 Para la configuración de los routers y los switches, se enviara un archivo en la carpeta del proyecto .txt en Word, donde se mostrara toda la configuración con la que corren los dispositivos de la red
 
-###Resultados y Análisis###
+### Resultados y Análisis
 
