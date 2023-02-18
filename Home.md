@@ -35,7 +35,9 @@ En el R1, ACL está ubicado de salida ya que no debe dejar que algunos paquetes 
 
 `Access-list 100 permit ip any any`
 
-Donde creamos un grupo de Access-list este está numerado con el 100, ya que indica que se trata de un ACL extendido, estos van de los rangos de 100-199, en el caso de realizar uno estándar, debe ir del 1-99. Luego indicamos la ip de la Vlan que restringimos con su respectiva wildcard, en este caso la única que tenía restricciones en la Intranet-Bog era la Vlan de ingeniería, donde debía acceder únicamente por el puerto 80 (HTTP) por esto todos los puertos (any) que sean iguales (eq) al 80. El resto de host debia acceder sin problema al servidor, por lo que el siguiente comando permite cualquier origen, a cualquier destino.
+Donde creamos un grupo de Access-list este está numerado con el 100, ya que indica que se trata de un ACL extendido, estos van de los rangos de 100-199, en el caso de realizar uno estándar, debe ir del 1-99. Luego indicamos la ip de la Vlan que restringimos con su respectiva wildcard, en este caso la única que tenía restricciones en la Intranet-Bog era la Vlan de ingeniería, donde debía acceder únicamente por el puerto 80 (HTTP) por esto todos los puertos (any) que sean iguales (eq) al 80. El resto de host debia acceder sin problema al servidor, por lo que el siguiente comando permite cualquier origen, a cualquier destino. Finalmente se le asigna a la interfaz del router del fa0/0 el ACL 100, de salida con este comando.
+
+`Ip access-group 100 out`
 
 Por parte del segundo filtro se realiza también de salida pero del router de Madrid, aumentamos el grupo de AC, para evitar cualquier posible conflicto. Se deniega el acceso al mismo server por puerto 80 a los hosts de Tesoreria, luego se bloquea el acceso de Vicepresidencia a todo el server, por lo que se bloquea toda la ip, no un puerto de ella. Luego los restantes pueden tener acceso.
   
@@ -44,6 +46,11 @@ Por parte del segundo filtro se realiza también de salida pero del router de Ma
 `Access-list 101 deny ip 10.115.4.0 0.0.1.255 host 161.125.10.14 `
 
 `Access-list 101 permit ip any any `
+
+Por ultimo le asignamos a la interfaz se0/0/0 el ACL de salida.
+
+`Ip access-group 101 out`
+
 
 ##5##
 
