@@ -7,7 +7,7 @@
 ##1##
 
 El esquema de direccionamiento que se realizo para este laboratorio, fue el siguiente, se mostrara a continuación:
-![image]()
+
 
 ![image](https://user-images.githubusercontent.com/63116950/219531250-2c2a49e5-7bc4-4825-afc4-efec26fd41ef.png)
 
@@ -15,7 +15,9 @@ Este direccionamiento es sobre el cual se basa todo el laboratorio. Para para in
 
 ##2##
 La topología implementada en cisco packet tracer
-![image](https://user-images.githubusercontent.com/63116950/219531630-8f28fcca-cd05-4dc6-a959-0f965112b941.png)
+
+![topologia](https://user-images.githubusercontent.com/88839008/219881717-03808680-bdc2-4502-844f-6f0bdc1d9995.png)
+
 
 ##3##
 La configuración que se realizo contiene ambos tipos de asignaciones, tanto dinámicas como estáticas, la parte estática se utilizo para configurar la zona de DMZ, WAN, y las diferentes direcciones de los switches y routers de la intranet tanto de Bogotá como de los enlaces de ISP, también estas direcciones estáticas se usaron en la red de intranet de Madrid, y sus respectivos Pc´s.
