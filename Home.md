@@ -9,6 +9,8 @@ El esquema de direccionamiento que se realizo para este laboratorio, fue el sigu
 ![image](https://user-images.githubusercontent.com/63116950/219531179-36184670-43f1-4d57-a838-96f6ed532d3e.png)
 
 ![image](https://user-images.githubusercontent.com/63116950/219531250-2c2a49e5-7bc4-4825-afc4-efec26fd41ef.png)
+![image](https://user-images.githubusercontent.com/99045699/219875003-7b9e7d56-8179-4c19-b53b-995a3d684d11.png)
+
 
 Este direccionamiento es sobre el cual se basa todo el laboratorio. Para para intranet, una en Bogotá, y otra en Madrid se hizo su respectivo Subneteo, el cual se mostrara mas adelante en la solución de este laboratorio.
 
