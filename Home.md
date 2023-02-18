@@ -53,6 +53,7 @@ Por ultimo le asignamos a la interfaz se0/0/0 el ACL de salida.
 
 `Ip access-group 101 out`
 
+Para esto no se hizo uso de algún servicio IPv4 adiciona, solo usamos de los puertos del servidor, las vlans y sus wildcards y ACL.
 
 _**5. Protocolo**_
 
