@@ -60,7 +60,23 @@ _**5. Protocolo**_
 
 El protocolo utilizado para la intercomunicación entre vlans e intra vlans fue "OSPF", esto para poder conectar los diferentes routers ISP, y las vlans en cada intranet (Bogotá y Madrid). 
 
-De igual manera, se utilizaron rutas estáticas, como la salida de la red DMZ a el router R1_Bog, o las correspondientes salidas a sus border routers de las intranet. Se adjunta evidencia de la configuración OSPF de todos los routers de la red
+De igual manera, se utilizaron rutas estáticas, como la salida de la red DMZ a el router R1_Bog, o las correspondientes salidas a sus border routers de las intranet. Se adjunta evidencia de la configuración OSPF de todos los routers de la red:
+
+Router Bogotá:
+
+![image](https://user-images.githubusercontent.com/63116950/219882807-2cc3248e-dda3-4c85-8091-0fd730b103a8.png)
+
+Routers ISP:
+
+![image](https://user-images.githubusercontent.com/63116950/219882824-966e3535-8a97-48e8-9cb3-10e8c0f74f6d.png)
+![image](https://user-images.githubusercontent.com/63116950/219882841-51a0fbe9-1d5d-4725-91b3-b17bcdd9acda.png)
+![image](https://user-images.githubusercontent.com/63116950/219882862-ab189356-61e8-4945-a660-706595bec8fc.png)
+![image](https://user-images.githubusercontent.com/63116950/219882878-6f9f5159-5631-4526-8c6b-c08f23b2cb97.png)
+
+Router Madrid:
+
+![image](https://user-images.githubusercontent.com/63116950/219882884-8b22c059-e496-48aa-83fc-992e2a7a883e.png)
+
 
 _**6. Adicionales**_
 
