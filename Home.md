@@ -137,11 +137,11 @@ Para la configuración de los routers y los switches, se enviara un archivo en l
 
 ### Resultados y Análisis
 
-_**1**_
+_**1.Diseño estructurado y desarrollo**_
 
 Como se mostro anteriormente, se respondió a las preguntas propuestas en para el desarrollo del laboratorio, y se documento todo el proceso de verificación de configuración de cada protocolo o servicio usado.
 
-_**2**_
+_**2. Servicios de red**_
 
 Para poder desarrollar el servicio de enrutamiento OSPF para el correcto funcionamiento, tuvimos que configurar toda la red de ISP, en donde a cada uno le asignamos una IP dentro de las subredes correspondientes para cada router, después de esto se configuro mediante el terminal el protocolo asignándole a este mismo los IP´s de cada uno de los ISP. Además al R1_BOG Y R1_ESP se le configuraron las IP´s del DMZ y la intranet. Analizando el trafico, podemos ver que con el protocolo OSPF hay un enrutamiento de los paquetes más eficiente dentro de los ISP y este protocolo es el que nos permite la conexión entre las redes de la intranet de MAD y la BOG además de los servicios web que también se pueden acceder desde ambas redes.
 
@@ -149,9 +149,29 @@ También, como se mencionaba anteriormente, se utilizaron los servicios de DHCP,
 
 Y el servidor DNS permite traducir la direccion del servidor web, a todos aquellos que necesitan encontrar la pagina web en la red de una formas mas sencilla, dando la capacidad a todos los computadores de las diferentes intranets de encontrar y ver la pagina web. Es por esto que este servicio es bastante importante en la configuración de esta red.
 
-_**3**_
+_**3. Análisis bidireccional del tráfico de la red**_
 
-bbb
+_Puerto 80_
+En este caso, para en análisis del tráfico, planteamos un DPU con filtros para los paquetes, en este caso es exactamente con un ping, y tiene la ventaja de poder especificar el puerto en el que estamos trabajando, algo que no logramos desde un ping directo. 
+
+![DPU 80](https://user-images.githubusercontent.com/88839008/219901514-c1116d19-b048-45ab-bc0a-9a6af3b65151.png)
+
+Al iniciar la simulación el paquete sale del PC1, llega a los switch 1, donde viaja al 3 y luego al 2, esto por se da por el protocolo STP, luego llega al router donde ACL no le permite sacar el paquete, ya que fue configurado para que al intentar sacar paquetes por el Fa0/0 haga la comprobación, y ya que nuestro PC se encuentra en las VLANS vetadas del acceso por el puerto 80, convierte el tipo a ICMP, que es un protocolo para diagnosticar problemas, este viaja devuelta a los switches y por la misma trayectoria llega al PC1, denegándole el acceso a la página web.
+
+![Flujo Bi 80](https://user-images.githubusercontent.com/88839008/219901534-3b4fd4db-5775-488d-9510-511f3763eac0.png)
+
+
+<img width="132" alt="80 not entering" src="https://user-images.githubusercontent.com/88839008/219901538-b096f805-3e0f-4580-b6d8-d67030067a1c.png">
+
+_Puerto 443_
+
+Para este modificamos el PDU que ya habíamos planteado para hacer ping a la página web, pero modificamos el puerto de llegada para poder usar de HTTPS.
+
+![DBU 443](https://user-images.githubusercontent.com/88839008/219901564-2fb8f3c2-9630-4a90-aac1-e366d56d3db3.png)
+
+En este caso ocurre lo mismo, el paquete sale del PC1, viaja por ese orden de switches por el STP entre ellos, y al llegar al Router pasa al switch de DMZ sin ningún inconveniente, ya que aun siendo perteneciente a la VLAN 50, por el puerto 443 puede acceder al servidor web, una vez llega la solicitud el PDU se devuelve por el mismo recorrido hasta el PC1, dejándonos acceder al contenido del servidor web.
+
+![Flujo 443](https://user-images.githubusercontent.com/88839008/219901577-6aa4ff75-798e-402a-a8a5-09ea1a0772a9.png)
 
 ### Retos
 
