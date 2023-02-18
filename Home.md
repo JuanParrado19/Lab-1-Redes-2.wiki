@@ -126,3 +126,14 @@ Para la configuración de los routers y los switches, se enviara un archivo en l
 
 ### Resultados y Análisis
 
+_**1**_
+
+Como se mostro anteriormente, se respondió a las preguntas propuestas en para el desarrollo del laboratorio, y se documento todo el proceso de verificación de configuración de cada protocolo o servicio usado.
+
+_**2**_
+
+aaa
+
+_**3**_
+
+bbb
